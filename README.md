@@ -1,6 +1,6 @@
 # Ganna Dental
 
-Online booking for a clinic, with a front-desk view. A portfolio demo by [HeadScratch](https://headscratch.vercel.app). The clinic and its patients are made up.
+Online booking for a clinic, with a front-desk view. A portfolio demo by [HeadScratch](https://headscratch.in). The clinic and its patients are made up.
 
 **Live:** https://ganna-dental.vercel.app
 

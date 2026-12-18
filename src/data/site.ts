@@ -125,7 +125,7 @@ export const site = {
   footer: {
     text: "Ganna Dental is a demo by HeadScratch. The clinic, the dentist and the patients are made up.",
     link: "Want one for your business?",
-    href: "https://headscratch.vercel.app/#contact",
+    href: "https://headscratch.in/#contact",
   },
 
   notFound: { heading: "There’s no page here", link: "Back to booking" },
