@@ -11,6 +11,17 @@ export const site = {
   url: "https://ganna-dental.vercel.app",
   skipLink: "Skip to booking",
   newTab: "(opens in a new tab)",
+  /** Personal previews for cold messages: ?for=Business+Name&city=City. See PreviewFor. */
+  preview: {
+    names: ["Ganna Dental"],
+    madeFor: "Preview made for {name}.",
+    note: "The dentist, treatments and times here are made up. Yours would take real bookings for your clinic.",
+    cta: "Make it mine",
+    dismiss: "Close the preview bar",
+    whatsapp: "919555895510",
+    message: "Hi Priyanshu! I saw the online booking preview you made for {name}. I’d like to talk about one like it.",
+    newTab: "(opens in a new tab)",
+  },
   loading: "Opening the diary…",
   saveFailed: "Your browser isn’t letting this page save, so changes will go when you close it.",
   nav: [

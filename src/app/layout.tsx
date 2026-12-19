@@ -3,6 +3,7 @@ import { Bagel_Fat_One, Onest } from "next/font/google";
 import { HireLink } from "@/components/HireLink";
 import { Nav } from "@/components/Nav";
 import { site } from "@/data/site";
+import { PreviewFor } from "@/components/PreviewFor";
 import "./globals.css";
 
 const onest = Onest({ subsets: ["latin"], variable: "--font-onest", display: "swap" });
@@ -23,6 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <a href="#main" className="btn btn-go sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-10">
           {site.skipLink}
         </a>
+        <PreviewFor copy={site.preview} />
         <header className="mx-auto flex w-full max-w-5xl flex-wrap items-center justify-between gap-x-6 px-4 py-4 sm:px-8">
           <p className="font-fat text-2xl">{site.name}</p>
           <Nav />
